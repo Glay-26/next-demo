@@ -17,6 +17,12 @@ export default function UseEffectDemo() {
   return (
     <div style={{ textAlign: 'center', padding: '40px', maxWidth: '500px', margin: '0 auto' }}>
       <h2>{title}</h2>
+      <button 
+        onClick={()=>setTitle('标题已改变')}
+        style={{ margin: '10px', padding: '10px 20px', fontSize: '16px', backgroundColor: '#0070f3', color: 'white', border: 'none', borderRadius: '5px', cursor: 'pointer' }}
+      >
+        修改标题
+      </button>
       <p style={{ fontSize: '24px', margin: '20px 0' }}>计数: {count}</p>
       <button 
         onClick={() => setCount(count + 1)}
